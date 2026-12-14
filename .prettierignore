@@ -1,0 +1,11 @@
+node_modules/
+dist/
+build/
+coverage/
+package-lock.json
+
+# A copy of DevGuide's original, replaced by its sync tool — never edited here.
+scripts/check-layers.mjs
+
+# Written by tests/fixtures/make-python.py, an item a line.
+tests/fixtures/python.json
